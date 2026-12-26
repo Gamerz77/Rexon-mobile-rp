@@ -2284,7 +2284,7 @@
         <Volume>100</Volume>
         <LoopCount>0</LoopCount>
         <SequenceType>0</SequenceType>
-        <Category>Minigame</Category>
+        <Category>Ambience</Category>
         <Files>
             <File>DISTANT_SIREN_01</File>
             <File>DISTANT_SIREN_02</File>
@@ -2303,7 +2303,7 @@
         <Volume>50</Volume>
         <LoopCount>0</LoopCount>
         <SequenceType>0</SequenceType>
-        <Category>Minigame</Category>
+        <Category>Ambience</Category>
         <Files>
             <File>DISTANT_URBAN_50CAL_01</File>
             <File>DISTANT_URBAN_50CAL_02</File>
@@ -2322,7 +2322,7 @@
         <Volume>75</Volume>
         <LoopCount>0</LoopCount>
         <SequenceType>0</SequenceType>
-        <Category>Minigame</Category>
+        <Category>Ambience</Category>
         <Files>
             <File>American_Robin_01</File>
             <File>American_Robin_02</File>
